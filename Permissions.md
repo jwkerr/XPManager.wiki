@@ -1,0 +1,14 @@
+- `xpmanager.command.bottle`: Grants permission to use the bottle command
+  - `xpmanager.command.bottle.*`: Grants permission to use all bottle command methods
+    - `xpmanager.command.bottle.convert`: Grants permission to use the bottle convert command method
+    - `xpmanager.command.bottle.get`: Grants permission to use the bottle get command method
+    - `xpmanager.command.bottle.mend`: Grants permission to use the bottle mend command method
+    - `xpmanager.command.bottle.store`: Grants permission to use the bottle store command method
+    - `xpmanager.command.bottle.toggle`: Grants permission to use the bottle toggle command method
+    - `xpmanager.command.bottle.toggle.*`: Grants permission to all bottle toggle methods
+      - `xpmanager.command.bottle.toggle.thrown`: Grants permission to toggle throwing store bottles to instantly consume them instead
+    - `xpmanager.command.bottle.until`: Grants permission to use the bottle until command method
+- `xpmanager.command.bottleadmin`: Grants permission to use the bottleadmin command
+  - `xpmanager.command.bottleadmin.*`: Grants permission to use all bottleadmin command methods
+    - `xpmanager.command.bottleadmin.get`: Grants permission to use the bottleadmin get command method
+    - `xpmanager.command.bottleadmin.store`: Grants permission to use the bottleadmin store command method
